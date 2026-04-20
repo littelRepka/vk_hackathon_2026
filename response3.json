@@ -1,0 +1,332 @@
+{
+  "results": [
+    {
+      "page_content": "date 2021-12-17 fromv.baranova@corp.example: Передадите приглашение знакомым PHPшникам? \n\nАктивисты PHP-сообщества проводят опрос, чтобы подвести итоги PHP-года: развитие технологий и людей, важные события, интересный контент и т.д.\n\nОпрос короткий, займет не больше 3 минут, а результаты помогут и нам в том числе лучше представлять индустрию.\n\nhttps://redacted.example/resource/005",
+      "dense_content": "date 2021-12-17 fromv.baranova@corp.example: Передадите приглашение знакомым PHPшникам? \n\nАктивисты PHP-сообщества проводят опрос, чтобы подвести итоги PHP-года: развитие технологий и людей, важные события, интересный контент и т.д.\n\nОпрос короткий, займет не больше 3 минут, а результаты помогут и нам в том числе лучше представлять индустрию.\n\nhttps://redacted.example/resource/005",
+      "sparse_content": "date 2021-12-17 fromv.baranova@corp.example: Передадите приглашение знакомым PHPшникам? \n\nАктивисты PHP-сообщества проводят опрос, чтобы подвести итоги PHP-года: развитие технологий и людей, важные события, интересный контент и т.д.\n\nОпрос короткий, займет не больше 3 минут, а результаты помогут и нам в том числе лучше представлять индустрию.\n\nhttps://redacted.example/resource/005",
+      "message_ids": [
+        "3666666666666666666"
+      ]
+    },
+    {
+      "page_content": "date 2021-12-19 fromv.baranova@corp.example: ",
+      "dense_content": "date 2021-12-19 fromv.baranova@corp.example: ",
+      "sparse_content": "date 2021-12-19 fromv.baranova@corp.example: ",
+      "message_ids": [
+        "3777777777777777777"
+      ]
+    },
+    {
+      "page_content": "date 2022-01-24 fromi.volkova@corp.example: ",
+      "dense_content": "date 2022-01-24 fromi.volkova@corp.example: ",
+      "sparse_content": "date 2022-01-24 fromi.volkova@corp.example: ",
+      "message_ids": [
+        "3888888888888888888"
+      ]
+    },
+    {
+      "page_content": "date 2022-01-28 froml.smirnova@corp.example: ",
+      "dense_content": "date 2022-01-28 froml.smirnova@corp.example: ",
+      "sparse_content": "date 2022-01-28 froml.smirnova@corp.example: ",
+      "message_ids": [
+        "3999999999999999999"
+      ]
+    },
+    {
+      "page_content": "date 2022-01-28 froma.zimina@team.example: ",
+      "dense_content": "date 2022-01-28 froma.zimina@team.example: ",
+      "sparse_content": "date 2022-01-28 froma.zimina@team.example: ",
+      "message_ids": [
+        "4111111111111111110"
+      ]
+    },
+    {
+      "page_content": "date 2022-02-17 froma.zimina@team.example: ",
+      "dense_content": "date 2022-02-17 froma.zimina@team.example: ",
+      "sparse_content": "date 2022-02-17 froma.zimina@team.example: ",
+      "message_ids": [
+        "4222222222222222221"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: Всем привет, кто-нибудь сталкивался с абортом syscall такого вида?",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: Всем привет, кто-нибудь сталкивался с абортом syscall такого вида?",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: Всем привет, кто-нибудь сталкивался с абортом syscall такого вида?",
+      "message_ids": [
+        "4333333333333333332"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: SIGABRT: abort\nPC=0x191919191 m=0 sigcode=0\n\ngoroutine 0 [idle]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaaaaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/mac",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: SIGABRT: abort\nPC=0x191919191 m=0 sigcode=0\n\ngoroutine 0 [idle]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaaaaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/mac",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: SIGABRT: abort\nPC=0x191919191 m=0 sigcode=0\n\ngoroutine 0 [idle]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaaaaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/mac",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: 0202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: 0202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: 0202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: os.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/ru",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: os.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/ru",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: os.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/ru",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: 242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Us",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: 242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Us",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: 242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Us",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: ntime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nrunti",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: ntime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nrunti",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: ntime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nrunti",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: ers/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: ers/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: ers/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: me.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\ngoroutine 1 [syscall, locked to thread]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaa",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: me.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\ngoroutine 1 [syscall, locked to thread]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaa",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: me.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\ngoroutine 1 [syscall, locked to thread]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaa",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example:  pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\ngoroutine 1 [syscall, locked to thread]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaaaaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example:  pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\ngoroutine 1 [syscall, locked to thread]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaaaaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example:  pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\ngoroutine 1 [syscall, locked to thread]:\ncrypto/x509/internal/macos.syscall(0x999999999, 0x0, 0xaaaaaaaaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: aaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: aaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: aaa, 0x17, 0x1d1d1d1, 0x0, 0x0)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/sys_darwin.go:95 +0x14 fp=0x2121212121 sp=0x2020202020 pc=0x555555555\ncrypto/x509/internal/macos.ID0046ID0046ID00({0xaaaaaaaaa, 0x17})\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: /src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: /src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: /src/crypto/x509/internal/macos/corefoundation.go:49 +0x84 fp=0x2222222222 sp=0x2121212121 pc=0x777777777\ncrypto/x509/internal/macos.init()\n        /Users/dev-sokolov/go/go1.17.3/src/crypto/x509/internal/macos/security.go:59 +0x80 fp=0x2323232323 sp=0x2222222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: 222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: 222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: 222222 pc=0x888888888\nruntime.doInit(0xbbbbbbbbb)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6498 +0x138 fp=0x2424242424 sp=0x2323232323 pc=0x444444444\nruntime.doInit(0xfffffffff)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: 475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddd",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: 475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddd",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: 475 +0x70 fp=0x2525252525 sp=0x2424242424 pc=0x333333333\nruntime.doInit(0x101010101)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2626262626 sp=0x2525252525 pc=0x333333333\nruntime.doInit(0x111111111)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddd",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: /go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 p",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: /go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 p",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: /go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2727272727 sp=0x2626262626 pc=0x333333333\nruntime.doInit(0xeeeeeeeee)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2828282828 sp=0x2727272727 pc=0x333333333\nruntime.doInit(0xddddddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 p",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: dddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: dddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: dddddd)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2929292929 sp=0x2828282828 pc=0x333333333\nruntime.doInit(0xccccccccc)\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:6475 +0x70 fp=0x2a2a2a2a2a sp=0x2929292929 pc=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: c=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\nr0      0x0\nr1      0x0\nr2      0x0\nr3      0x0\nr4      0x0\nr5      0x0\nr6      0x1\nr7      0x131313131\nr8      0x1f1f1f1f1f1f1f1f\nr9      0x1e1e1e1e1e1e1e1e\nr10     0x2c2c2c2c2c2c2c2c\nr11     0xa\nr12     0x0\nr13     0x38\nr14   ",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: c=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\nr0      0x0\nr1      0x0\nr2      0x0\nr3      0x0\nr4      0x0\nr5      0x0\nr6      0x1\nr7      0x131313131\nr8      0x1f1f1f1f1f1f1f1f\nr9      0x1e1e1e1e1e1e1e1e\nr10     0x2c2c2c2c2c2c2c2c\nr11     0xa\nr12     0x0\nr13     0x38\nr14   ",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: c=0x333333333\nruntime.main()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/proc.go:238 +0x22c fp=0x2b2b2b2b2b sp=0x2a2a2a2a2a pc=0x222222222\nruntime.goexit()\n        /Users/dev-sokolov/go/go1.17.3/src/runtime/asm_arm64.s:1133 +0x4 fp=0x2b2b2b2b2b sp=0x2b2b2b2b2b pc=0x666666666\n\nr0      0x0\nr1      0x0\nr2      0x0\nr3      0x0\nr4      0x0\nr5      0x0\nr6      0x1\nr7      0x131313131\nr8      0x1f1f1f1f1f1f1f1f\nr9      0x1e1e1e1e1e1e1e1e\nr10     0x2c2c2c2c2c2c2c2c\nr11     0xa\nr12     0x0\nr13     0x38\nr14   ",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: x2b2b2b2b2b pc=0x666666666\n\nr0      0x0\nr1      0x0\nr2      0x0\nr3      0x0\nr4      0x0\nr5      0x0\nr6      0x1\nr7      0x131313131\nr8      0x1f1f1f1f1f1f1f1f\nr9      0x1e1e1e1e1e1e1e1e\nr10     0x2c2c2c2c2c2c2c2c\nr11     0xa\nr12     0x0\nr13     0x38\nr14     0x1c1c1c1\nr15     0x0\nr16     0x148\nr17     0x1b1b1b1b1\nr18     0x0\nr19     0x6\nr20     0x141414141\nr21     0x103\nr22     0x171717171\nr23     0x121212121\nr24     0x0\nr25     0x0\nr26     0x181818181\nr27     0x141414141\nr28     0x760\nr29     0x161616161\nlr",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: x2b2b2b2b2b pc=0x666666666\n\nr0      0x0\nr1      0x0\nr2      0x0\nr3      0x0\nr4      0x0\nr5      0x0\nr6      0x1\nr7      0x131313131\nr8      0x1f1f1f1f1f1f1f1f\nr9      0x1e1e1e1e1e1e1e1e\nr10     0x2c2c2c2c2c2c2c2c\nr11     0xa\nr12     0x0\nr13     0x38\nr14     0x1c1c1c1\nr15     0x0\nr16     0x148\nr17     0x1b1b1b1b1\nr18     0x0\nr19     0x6\nr20     0x141414141\nr21     0x103\nr22     0x171717171\nr23     0x121212121\nr24     0x0\nr25     0x0\nr26     0x181818181\nr27     0x141414141\nr28     0x760\nr29     0x161616161\nlr",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: x2b2b2b2b2b pc=0x666666666\n\nr0      0x0\nr1      0x0\nr2      0x0\nr3      0x0\nr4      0x0\nr5      0x0\nr6      0x1\nr7      0x131313131\nr8      0x1f1f1f1f1f1f1f1f\nr9      0x1e1e1e1e1e1e1e1e\nr10     0x2c2c2c2c2c2c2c2c\nr11     0xa\nr12     0x0\nr13     0x38\nr14     0x1c1c1c1\nr15     0x0\nr16     0x148\nr17     0x1b1b1b1b1\nr18     0x0\nr19     0x6\nr20     0x141414141\nr21     0x103\nr22     0x171717171\nr23     0x121212121\nr24     0x0\nr25     0x0\nr26     0x181818181\nr27     0x141414141\nr28     0x760\nr29     0x161616161\nlr",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example:   0x1c1c1c1\nr15     0x0\nr16     0x148\nr17     0x1b1b1b1b1\nr18     0x0\nr19     0x6\nr20     0x141414141\nr21     0x103\nr22     0x171717171\nr23     0x121212121\nr24     0x0\nr25     0x0\nr26     0x181818181\nr27     0x141414141\nr28     0x760\nr29     0x161616161\nlr      0x1a1a1a1a1\nsp      0x151515151\npc      0x191919191\nfault   0x191919191",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example:   0x1c1c1c1\nr15     0x0\nr16     0x148\nr17     0x1b1b1b1b1\nr18     0x0\nr19     0x6\nr20     0x141414141\nr21     0x103\nr22     0x171717171\nr23     0x121212121\nr24     0x0\nr25     0x0\nr26     0x181818181\nr27     0x141414141\nr28     0x760\nr29     0x161616161\nlr      0x1a1a1a1a1\nsp      0x151515151\npc      0x191919191\nfault   0x191919191",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example:   0x1c1c1c1\nr15     0x0\nr16     0x148\nr17     0x1b1b1b1b1\nr18     0x0\nr19     0x6\nr20     0x141414141\nr21     0x103\nr22     0x171717171\nr23     0x121212121\nr24     0x0\nr25     0x0\nr26     0x181818181\nr27     0x141414141\nr28     0x760\nr29     0x161616161\nlr      0x1a1a1a1a1\nsp      0x151515151\npc      0x191919191\nfault   0x191919191",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example:       0x1a1a1a1a1\nsp      0x151515151\npc      0x191919191\nfault   0x191919191",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example:       0x1a1a1a1a1\nsp      0x151515151\npc      0x191919191\nfault   0x191919191",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example:       0x1a1a1a1a1\nsp      0x151515151\npc      0x191919191\nfault   0x191919191",
+      "message_ids": [
+        "4444444444444444444"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromd.sokolov@team.example: Железка MacBook Air (M1, 2020)",
+      "dense_content": "date 2022-03-31 fromd.sokolov@team.example: Железка MacBook Air (M1, 2020)",
+      "sparse_content": "date 2022-03-31 fromd.sokolov@team.example: Железка MacBook Air (M1, 2020)",
+      "message_ids": [
+        "4555555555555555555"
+      ]
+    },
+    {
+      "page_content": "date 2022-03-31 fromp.korovin@corp.example: видимо тебе под strace'ом смотреть, что там за сисколл был и что в него передали",
+      "dense_content": "date 2022-03-31 fromp.korovin@corp.example: видимо тебе под strace'ом смотреть, что там за сисколл был и что в него передали",
+      "sparse_content": "date 2022-03-31 fromp.korovin@corp.example: видимо тебе под strace'ом смотреть, что там за сисколл был и что в него передали",
+      "message_ids": [
+        "4666666666666666666"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-01 fromg.belov@team.example: не оно? https://redacted.example/resource/002",
+      "dense_content": "date 2022-04-01 fromg.belov@team.example: не оно? https://redacted.example/resource/002",
+      "sparse_content": "date 2022-04-01 fromg.belov@team.example: не оно? https://redacted.example/resource/002",
+      "message_ids": [
+        "4777777777777777777"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-01 fromd.sokolov@team.example: Не похоже",
+      "dense_content": "date 2022-04-01 fromd.sokolov@team.example: Не похоже",
+      "sparse_content": "date 2022-04-01 fromd.sokolov@team.example: Не похоже",
+      "message_ids": [
+        "4888888888888888888"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-05 froma.zimina@team.example: ",
+      "dense_content": "date 2022-04-05 froma.zimina@team.example: ",
+      "sparse_content": "date 2022-04-05 froma.zimina@team.example: ",
+      "message_ids": [
+        "4999999999999999999"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-07 froma.zimina@team.example: ",
+      "dense_content": "date 2022-04-07 froma.zimina@team.example: ",
+      "sparse_content": "date 2022-04-07 froma.zimina@team.example: ",
+      "message_ids": [
+        "5111111111111111110"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-08 fromn.ermakova@team.example: Всем привет! 👋 Написано, что чатик и для вопросов тоже, нужен совет :D решили причесать структуру гошного проекта под какой-нибудь +- общепринятый вид, но возникла проблема c тем, в какую папку положить файлы создания/схем баз данных, потому что вроде как оно и не build/, и не scripts/, а ресерч по прочим репам опенсорса ничего ясного не дал (  где такие скрипты лучше разместить или где бы вы их ожидали увидеть в репе?",
+      "dense_content": "date 2022-04-08 fromn.ermakova@team.example: Всем привет! 👋 Написано, что чатик и для вопросов тоже, нужен совет :D решили причесать структуру гошного проекта под какой-нибудь +- общепринятый вид, но возникла проблема c тем, в какую папку положить файлы создания/схем баз данных, потому что вроде как оно и не build/, и не scripts/, а ресерч по прочим репам опенсорса ничего ясного не дал (  где такие скрипты лучше разместить или где бы вы их ожидали увидеть в репе?",
+      "sparse_content": "date 2022-04-08 fromn.ermakova@team.example: Всем привет! 👋 Написано, что чатик и для вопросов тоже, нужен совет :D решили причесать структуру гошного проекта под какой-нибудь +- общепринятый вид, но возникла проблема c тем, в какую папку положить файлы создания/схем баз данных, потому что вроде как оно и не build/, и не scripts/, а ресерч по прочим репам опенсорса ничего ясного не дал (  где такие скрипты лучше разместить или где бы вы их ожидали увидеть в репе?",
+      "message_ids": [
+        "5222222222222222221"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-08 fromr.efimov@corp.example: У нас в корне в migrations валяются запросы на альтер таблиц)",
+      "dense_content": "date 2022-04-08 fromr.efimov@corp.example: У нас в корне в migrations валяются запросы на альтер таблиц)",
+      "sparse_content": "date 2022-04-08 fromr.efimov@corp.example: У нас в корне в migrations валяются запросы на альтер таблиц)",
+      "message_ids": [
+        "5333333333333333332"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-08 fromd.sokolov@team.example: ",
+      "dense_content": "date 2022-04-08 fromd.sokolov@team.example: ",
+      "sparse_content": "date 2022-04-08 fromd.sokolov@team.example: ",
+      "message_ids": [
+        "5444444444444444443"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-08 fromd.sokolov@team.example: ",
+      "dense_content": "date 2022-04-08 fromd.sokolov@team.example: ",
+      "sparse_content": "date 2022-04-08 fromd.sokolov@team.example: ",
+      "message_ids": [
+        "5555555555555555555"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-11 fromk.zorin@corp.example: ",
+      "dense_content": "date 2022-04-11 fromk.zorin@corp.example: ",
+      "sparse_content": "date 2022-04-11 fromk.zorin@corp.example: ",
+      "message_ids": [
+        "5666666666666666666"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-11 fromd.sokolov@team.example: ",
+      "dense_content": "date 2022-04-11 fromd.sokolov@team.example: ",
+      "sparse_content": "date 2022-04-11 fromd.sokolov@team.example: ",
+      "message_ids": [
+        "5777777777777777777"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-11 fromk.zorin@corp.example: ",
+      "dense_content": "date 2022-04-11 fromk.zorin@corp.example: ",
+      "sparse_content": "date 2022-04-11 fromk.zorin@corp.example: ",
+      "message_ids": [
+        "5888888888888888888"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-11 fromd.sokolov@team.example: ",
+      "dense_content": "date 2022-04-11 fromd.sokolov@team.example: ",
+      "sparse_content": "date 2022-04-11 fromd.sokolov@team.example: ",
+      "message_ids": [
+        "5999999999999999999"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-11 fromk.zorin@corp.example: Какой командой сборка происходит?",
+      "dense_content": "date 2022-04-11 fromk.zorin@corp.example: Какой командой сборка происходит?",
+      "sparse_content": "date 2022-04-11 fromk.zorin@corp.example: Какой командой сборка происходит?",
+      "message_ids": [
+        "6111111111111111110"
+      ]
+    },
+    {
+      "page_content": "date 2022-04-14 froma.zimina@team.example: ",
+      "dense_content": "date 2022-04-14 froma.zimina@team.example: ",
+      "sparse_content": "date 2022-04-14 froma.zimina@team.example: ",
+      "message_ids": [
+        "6222222222222222221"
+      ]
+    }
+  ]
+}

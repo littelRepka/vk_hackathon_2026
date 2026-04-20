@@ -1,0 +1,521 @@
+{
+"data":{
+
+    "chat": {
+      "id": "58201@chat.example",
+      "name": "Go Nova",
+      "sn": "58201@chat.example",
+      "type": "group",
+      "is_public": true,
+      "members_count": 766,
+      "members": null
+    },
+    "overlap_messages": [],
+    "new_messages":[
+        
+  {
+    "id": "4000000000000000000",
+    "thread_sn": null,
+    "time": 1643372760,
+    "text": "",
+    "sender_id": "a.petrov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Привет всем! Начинаем пилот по внедрению новой системы мониторинга производительности. Планируем запустить в тестовом режиме на 3 проектах.\n\nСистема будет отслеживать метрики загрузки CPU, потребление памяти, время отклика API и другие ключевые показатели.\n\nДанные будут собираться в реальном времени и доступны через дашборд. Также предусмотрена система алертов при превышении пороговых значений.\n\nБудем рады вашему участию в пилоте. Для подключения или вопросов — обращайтесь по ссылке: https://redacted.example/resource/011\n\nПо всем техническим вопросам — Алексей Петров."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000001",
+    "thread_sn": null,
+    "time": 1643372765,
+    "text": "",
+    "sender_id": "m.ivanova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, напоминаю про встречу по планированию Q2. Встреча пройдет в пятницу в 15:00 в конференц-зале Б.\n\nНа повестке:\n- Обсуждение KPI за первый квартал\n- Постановка целей на следующий квартал\n- Распределение ресурсов между проектами\n\nПросьба подтвердить участие до четверга. Ссылка на встречу: https://redacted.example/meeting/q2planning"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000002",
+    "thread_sn": null,
+    "time": 1643372770,
+    "text": "",
+    "sender_id": "d.sokolov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Ребята, вышел новый релиз библиотеки для работы с ML. В нем исправлены критические баги и добавлена поддержка последних версий TensorFlow.\n\nОсновные изменения:\n- Улучшенная стабильность\n- Поддержка GPU ускорения\n- Новый API для обучения моделей\n\nДокументация обновлена, примеры кода доступны в репозитории. Рекомендую обновиться как можно скорее."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000003",
+    "thread_sn": null,
+    "time": 1643372775,
+    "text": "",
+    "sender_id": "e.kuznetsova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Уважаемые коллеги, приглашаем всех на внутреннюю конференцию по DevOps практикам. Событие состоится 25 марта в онлайн-формате.\n\nНа конференции выступят эксперты из нашей команды:\n- Иванов И.И. - 'Автоматизация деплоя'\n- Петрова А.А. - 'Мониторинг и логирование'\n- Смирнов Д.Д. - 'Безопасность в CI/CD'\n\nРегистрация открыта по ссылке: https://redacted.example/conf/devops2022"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000004",
+    "thread_sn": null,
+    "time": 1643372780,
+    "text": "",
+    "sender_id": "f.morozov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Запускаем новый внутренний портал для обмена знаниями между командами. Портал будет содержать:\n\n- Базу решений типовых задач\n- Шаблоны документации\n- Обучающие материалы\n- Кейсы успешных проектов\n\nПриглашаем всех зарегистрироваться и начать делиться опытом. Ссылка на портал: https://knowledge.corp.example\n\nАдминистрирование портала — команда методологии."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+
+  {
+    "id": "4000000000000000005",
+    "thread_sn": null,
+    "time": 1643372785,
+    "text": "",
+    "sender_id": "g.popova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, объявляем набор в школу разработки. Программа рассчитана на 3 месяца и включает:\n\n- Теоретические занятия по архитектуре\n- Практические задания\n- Наставничество опытных сотрудников\n- Финальный проект\n\nЗаявки принимаются до 1 апреля. Подробности и регистрация: https://redacted.example/school/dev2022"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000006",
+    "thread_sn": null,
+    "time": 1643372790,
+    "text": "",
+    "sender_id": "h.volkov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Обновление по инфраструктуре: завершено миграция на новую систему хранения данных. Теперь у нас:\n\n- Повышенная отказоустойчивость\n- Улучшенная производительность\n- Автоматическое резервное копирование\n- Расширенные возможности масштабирования\n\nВсе сервисы работают в штатном режиме. При возникновении проблем — обращайтесь в службу поддержки."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000007",
+    "thread_sn": null,
+    "time": 1643372795,
+    "text": "",
+    "sender_id": "i.novikova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Запускаем пилот по внедрению гибких графиков работы. В рамках пилота:\n\n- Возможность выбора рабочего времени в пределах 7-19\n- Удаленная работа 2 дня в неделю\n- Гибкий перерыв на обед\n\nПилот будет проходить на 5 командах. Результаты оценки после 2 месяцев. Заявки принимаются до 25 марта."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000008",
+    "thread_sn": null,
+    "time": 1643372800,
+    "text": "",
+    "sender_id": "j.fedorov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, напоминаем про обязательное обучение по информационной безопасности. Тренинг должен пройти каждый сотрудник.\n\nТемы тренинга:\n- Защита персональных данных\n- Работа с конфиденциальной информацией\n- Безопасность в сетях\n- Фишинг и социальная инженерия\n\nСрок прохождения — до 31 марта. Ссылка на курс: https://edu.corp.example/security"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000009",
+    "thread_sn": null,
+    "time": 1643372805,
+    "text": "",
+    "sender_id": "k.makarova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Анонсируем запуск внутреннего хакатона 'Инновации 2022'. Тема этого года — 'AI в бизнес-процессах'.\n\nУчастие могут принять все желающие в формате команд по 3-5 человек.\n\nПризы:\n- 1 место — 100 000 руб.\n- 2 место — 60 000 руб.\n- 3 место — 30 000 руб.\n\nРегистрация открыта до 15 апреля. Подробности: https://redacted.example/hackathon"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000010",
+    "thread_sn": null,
+    "time": 1643372810,
+    "text": "",
+    "sender_id": "l.antonov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Вышел новый внутренний стандарт по написанию документации. Основные изменения:\n\n- Единый стиль оформления\n- Структура документа по шаблону\n- Обязательные разделы\n- Рецензирование перед публикацией\n\nВсе новые документы должны соответствовать новому стандарту. Старые документы рекомендуется обновить в течение 3 месяцев."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000011",
+    "thread_sn": null,
+    "time": 1643372815,
+    "text": "",
+    "sender_id": "m.semenova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, начинаем опрос по выбору нового корпоративного мессенджера. Варианты:\n\n- Slack Pro\n- Microsoft Teams\n- Discord Enterprise\n- Zoom Workplace\n\nГолосование продлится неделю. Результаты повлияют на дальнейшую унификацию коммуникаций. Ссылка для голосования: https://redacted.example/vote/messenger"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000012",
+    "thread_sn": null,
+    "time": 1643372820,
+    "text": "",
+    "sender_id": "n.yakovlev@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Анонсируем запуск программы наставничества для новых сотрудников. Программа включает:\n\n- Индивидуальный план адаптации\n- Регулярные встречи с наставником\n- Обучение по специализации\n- Обратную связь от руководителя\n\nЖелающим стать наставником — регистрироваться до 20 апреля. Подробности: https://mentor.corp.example"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000013",
+    "thread_sn": null,
+    "time": 1643372825,
+    "text": "",
+    "sender_id": "o.solovyov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Объявляем конкурс на лучший внутренний инструмент. Принимаются заявки на:\n\n- Автоматизацию рутинных задач\n- Улучшение внутренних процессов\n- Анализ данных\n- Визуализацию метрик\n\nПобедители получат призы и возможность представить свой инструмент на всей компании. Подача заявок до 30 апреля. Контакт для связи: o.solovyov@corp.example"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000014",
+    "thread_sn": null,
+    "time": 1643372830,
+    "text": "",
+    "sender_id": "p.andreeva@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Завершено обновление системы управления проектами. Новые возможности:\n\n- Интеграция с календарем\n- Автоматическое создание задач\n- Визуализация прогресса\n- Уведомления в мессенджер\n\nВсе проекты автоматически обновлены. Обучающий вебинар пройдет в четверг в 14:00. Ссылка: https://redacted.example/webinar/projects"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  
+  {
+    "id": "4000000000000000015",
+    "thread_sn": null,
+    "time": 1643372835,
+    "text": "",
+    "sender_id": "q.dmitriev@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, объявляем старт программы 'Лучший сотрудник месяца'. Критерии оценки:\n\n- Профессиональные достижения\n- Командная работа\n- Инициативность\n- Клиентоориентированность\n\nНоминации будут объявляться ежемесячно. Победитель получает денежный приз и сертификат. Подача номинаций от коллег — через HR-портал."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000016",
+    "thread_sn": null,
+    "time": 1643372840,
+    "text": "",
+    "sender_id": "r.komarov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Вышла новая версия корпоративного мобильного приложения. Обновления:\n\n- Удобный интерфейс\n- Уведомления о событиях\n- Доступ к внутренним ресурсам\n- Онлайн-чат с HR\n\nОбязательно обновите приложение в своих магазинах. Поддержка Android и iOS. Версия 2.1.0 и выше."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000017",
+    "thread_sn": null,
+    "time": 1643372845,
+    "text": "",
+    "sender_id": "s.nikitina@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Запускаем внутреннюю платформу для проведения опросов и сбора обратной связи. Платформа позволяет:\n\n- Создавать опросы без технической поддержки\n- Анализировать результаты в реальном времени\n- Экспортировать данные\n- Интеграцию с другими системами\n\nДоступ по ссылке: https://survey.corp.example. Обучение работе — во вторник в 10:00."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000018",
+    "thread_sn": null,
+    "time": 1643372850,
+    "text": "",
+    "sender_id": "t.bogdanov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, напоминаем о предстоящем техническом аудите безопасности. Аудит пройдет с 5 по 15 апреля.\n\nНа проверке:\n- Все внешние API\n- Внутренние сервисы\n- Системы аутентификации\n- Хранилища данных\n\nВ этот период возможны кратковременные перебои. График работ будет опубликован отдельно."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000019",
+    "thread_sn": null,
+    "time": 1643372855,
+    "text": "",
+    "sender_id": "u.matveeva@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Открываем регистрацию на летнюю стажировку для студентов. Программа включает: Работу над реальными проектами Наставничество от опытных специалистов Образовательные мероприятия\n- Возможность трудоустройства\n\nСтажировка пройдет с июня по август. Подробности и подача заявок: https://internship.corp.example"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000020",
+    "thread_sn": null,
+    "time": 1643372860,
+    "text": "",
+    "sender_id": "v.kalinin@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Запускаем пилот по внедрению системы автоматического тестирования. Цель — повышение качества кода и снижение времени на релизы.\n\nСистема будет интегрирована в существующий CI/CD процесс. В пилоте примут участие 10 проектов.\n\nОжидаемые результаты:\n- Снижение количества багов на 30%\n- Ускорение доставки фич\n- Повышение доверия к коду"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000021",
+    "thread_sn": null,
+    "time": 1643372865,
+    "text": "",
+    "sender_id": "w.ermakova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, приглашаем на внутреннюю конференцию 'Future Tech'. Темы выступлений:\n\n- Искусственный интеллект\n- Блокчейн технологии\n- Квантовые вычисления\n- AR/VR решения\n\nКонференция пройдет 10 мая в гибридном формате. Регистрация открыта. Подробности: https://redacted.example/conf/futuretech\n\nВыступающие — ведущие специалисты из нашей R&D лаборатории."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000022",
+    "thread_sn": null,
+    "time": 1643372870,
+    "text": "",
+    "sender_id": "x.kirillov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Завершено обновление системы управления знаниями. Теперь база включает:\n\n- Поиск по контенту\n- Рейтинг полезности материалов\n- Комментарии и обсуждения\n- Интеграцию с мессенджером\n\nВсе старые статьи были перенесены. Новая система обеспечивает быстрый поиск нужной информации. Доступ: https://kb.corp.example"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000023",
+    "thread_sn": null,
+    "time": 1643372875,
+    "text": "",
+    "sender_id": "y.stepanova@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Объявляем о запуске программы 'Инновационный фонд'. Фонд поддерживает внутренние инициативы:\n\n- Разработка прототипов\n- Исследовательские проекты\n- Эксперименты с новыми технологиями\n- Пилотные запуски\n\nМаксимальный бюджет на проект — 500 000 руб. Подача заявок до 20 апреля. Подробности: https://innovation-fund.corp.example"
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  },
+  {
+    "id": "4000000000000000024",
+    "thread_sn": null,
+    "time": 1643372880,
+    "text": "",
+    "sender_id": "z.orlov@corp.example",
+    "file_snippets": "",
+    "parts": [
+      {
+        "mediaType": "text",
+        "text": "Коллеги, напоминаем о важности соблюдения сроков сдачи отчетности. Новый регламент:\n\n- Еженедельные отчеты до 12:00 понедельника\n- Месячные отчеты до 5 числа следующего месяца\n- Квартальные — до 15 числа\n\nСистема автоматически напоминает о сроках. Опоздания влияют на KPI команды. Вопросы по отчетности — к своему менеджеру."
+      }
+    ],
+    "mentions": [],
+    "member_event": null,
+    "is_system": false,
+    "is_hidden": false,
+    "is_forward": false,
+    "is_quote": false
+  }
+
+
+
+    ]}}

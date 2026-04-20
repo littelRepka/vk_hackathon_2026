@@ -1,0 +1,260 @@
+# main.py (index)
+import logging
+import os
+from datetime import datetime
+from functools import lru_cache
+from typing import Any
+import asyncio
+import hashlib
+import numpy as np # Добавлено для нормализации
+from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
+from pydantic import BaseModel
+
+# Ваш сервис должен считывать эти переменные из окружения (env), так как проверяющая система управляет ими
+HOST = os.getenv("HOST", "0.0.0.0")
+PORT = int(os.getenv("PORT", "8001"))
+
+logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
+logger = logging.getLogger("index-service")
+
+# Модель данных, которую мы предоставляем и рассчитываем получать от вас
+class Chat(BaseModel):
+    id: str
+    name: str
+    sn: str
+    type: str  # group, channel, private
+    is_public: bool | None = None
+    members_count: int | None = None
+    members: list[dict[str, Any]] | None = None
+
+class Message(BaseModel):
+    id: str
+    thread_sn: str | None = None
+    time: int
+    text: str
+    sender_id: str
+    file_snippets: str
+    parts: list[dict[str, Any]] | None = None
+    mentions: list[str] | None = None
+    member_event: dict[str, Any] | None = None
+    is_system: bool
+    is_hidden: bool
+    is_forward: bool
+    is_quote: bool
+
+class ChatData(BaseModel):
+    chat: Chat
+    overlap_messages: list[Message]
+    new_messages: list[Message]
+
+class IndexAPIRequest(BaseModel):
+    data: ChatData
+
+# dense_content будет передан в dense embedding модель для построения семантического вектора.
+# sparse_content будет передан в sparse модель для построения разреженного индекса "по словам".
+# Можно оставить dense_content и sparse_content равными page_content,
+# а можно формировать для них разные версии текста.
+class IndexAPIItem(BaseModel):
+    page_content: str
+    dense_content: str
+    sparse_content: str
+    message_ids: list[str]
+
+class IndexAPIResponse(BaseModel):
+    results: list[IndexAPIItem]
+
+class SparseEmbeddingRequest(BaseModel):
+    texts: list[str]
+
+class SparseVector(BaseModel):
+    indices: list[int]
+    values: list[float]
+
+class SparseEmbeddingResponse(BaseModel):
+    vectors: list[SparseVector]
+
+app = FastAPI(title="Index Service", version="0.1.0")
+
+# Ваша внутренняя логика построения чанков. Можете делать всё, что посчитаете нужным.
+# Текущий код – минимальный пример
+CHUNK_SIZE = 1024  # Увеличено для Qwen3
+OVERLAP_SIZE = 256  # Можно оставить, или адаптировать
+MAX_TOKEN_LIMIT = 150  # Примерный лимит токенов для одного чанка текста
+SPARSE_MODEL_NAME = "Qdrant/bm25"
+FASTEMBED_CACHE_PATH = "/models/fastembed"
+
+# Важная переменная, которая позволяет вычислять sparse вектор в несколько ядер. Не рекомендуется изменять.
+UVICORN_WORKERS = 8
+
+def render_message(message: Message) -> str:
+    text = ""
+    if message.text:
+        text += message.text
+
+    if message.parts:
+        parts_text: list[str] = []
+        for part in message.parts:
+            # parts различаются по своему типу, см. README.md
+            part_text = part.get("text")
+            if isinstance(part_text, str) and part_text:
+                parts_text.append(part_text)
+        if parts_text:
+            if text:
+                text += "\n"
+            text += "\n".join(parts_text)
+
+    return text
+
+def build_chunks(
+    overlap_messages: list[Message],
+    new_messages: list[Message],
+) -> list[IndexAPIItem]:
+    result: list[IndexAPIItem] = []
+
+    def format_date(timestamp: int) -> str:
+        try:
+            seconds = timestamp / 1000 if timestamp > 1_000_000_000_000 else timestamp
+            return datetime.utcfromtimestamp(seconds).strftime("%Y-%m-%d")
+        except Exception:
+            return "1970-01-01"
+
+    def count_tokens(text: str) -> int:
+        return len(text.split())
+
+    def slice_tail_by_tokens(text: str, max_tokens: int) -> str:
+        if max_tokens <= 0:
+            return ""
+        tokens = text.split()
+        if len(tokens) <= max_tokens:
+            return text
+        return " ".join(tokens[-max_tokens:])
+
+    def split_text_by_tokens(text: str, chunk_size: int) -> list[str]:
+        tokens = text.split()
+        return [" ".join(tokens[i:i + chunk_size]) for i in range(0, len(tokens), chunk_size)]
+
+    all_messages = overlap_messages + new_messages
+    rendered_messages = [render_message(message) for message in all_messages]
+    overlap_count = len(overlap_messages)
+
+    previous_text = ""
+    for idx in range(overlap_count, len(all_messages)):
+        current = all_messages[idx]
+        current_text = rendered_messages[idx]
+        if not current_text:
+            continue
+
+        metadata = f"[data: {format_date(current.time)} | sender: {current.sender_id or ''}]"
+
+        # Разбить текущее сообщение на части по лимиту токенов
+        current_parts = split_text_by_tokens(current_text, MAX_TOKEN_LIMIT)
+
+        for part_idx, part in enumerate(current_parts):
+            # Для первой части взять хвост предыдущего сообщения
+            if part_idx == 0:
+                available_tokens = MAX_TOKEN_LIMIT - count_tokens(part)
+                previous_tail = slice_tail_by_tokens(previous_text, available_tokens)
+                chunk_text = previous_tail
+                if chunk_text and part:
+                    chunk_text += "\n"
+                chunk_text += part
+            else:
+                # Для последующих частей взять хвост из предыдущей части текущего сообщения
+                prev_part = current_parts[part_idx - 1]
+                available_tokens = MAX_TOKEN_LIMIT - count_tokens(part)
+                previous_tail = slice_tail_by_tokens(prev_part, available_tokens)
+                chunk_text = previous_tail
+                if chunk_text and part:
+                    chunk_text += "\n"
+                chunk_text += part
+
+            # Добавить метаданные в начало чанка
+            full_chunk_text = f"{metadata}\n{chunk_text}"
+
+            result.append(
+                IndexAPIItem(
+                    page_content=full_chunk_text,
+                    dense_content=full_chunk_text,
+                    sparse_content=full_chunk_text,
+                   # metadata=metadata,
+                   # current_message_id=current.id,
+                    message_ids=[current.id],
+                )
+            )
+
+        # Обновить previous_text для следующего сообщения
+        previous_text = current_text
+
+    return result
+
+
+
+# Ваш сервис должен имплементировать оба этих метода
+@app.get("/health")
+async def health() -> dict[str, str]:
+    return {"status": "ok"}
+
+@app.post("/index", response_model=IndexAPIResponse)
+async def index(payload: IndexAPIRequest) -> IndexAPIResponse:
+    return IndexAPIResponse(
+        results=build_chunks(
+            payload.data.overlap_messages,
+            payload.data.new_messages,
+        )
+    )
+
+@lru_cache(maxsize=1)
+def get_sparse_model():
+    from fastembed import SparseTextEmbedding
+    # можете делать любой вектор, который будет совместим с вашим поиском в Qdrant
+    # помните об ограничении времени выполнения вашей работы в тестирующей системе
+    logger.info(
+        "Loading sparse model %s from cache %s",
+        SPARSE_MODEL_NAME,
+        FASTEMBED_CACHE_PATH,
+    )
+    return SparseTextEmbedding(model_name=SPARSE_MODEL_NAME)
+
+def embed_sparse_texts(texts: list[str]) -> list[SparseVector]:
+    model = get_sparse_model()
+    vectors: list[dict[str, list[int] | list[float]]] = []
+    for item in model.embed(texts):
+        vectors.append(
+            {
+                "indices": item.indices.tolist(),
+                "values": item.values.tolist(),
+            }
+        )
+
+    return vectors
+
+@app.post("/sparse_embedding")
+async def sparse_embedding(payload: SparseEmbeddingRequest) -> dict[str, Any]:
+    # Проверяющая система вызывает этот endpoint при создании коллекции
+    vectors = await asyncio.to_thread(embed_sparse_texts, payload.texts)
+    return {"vectors": vectors}
+
+
+# красивая обработка ошибок
+@app.exception_handler(Exception)
+async def exception_handler(request: Request, exc: Exception) -> JSONResponse:
+    logger.exception(exc)
+    if isinstance(exc, RequestValidationError):
+        return JSONResponse(status_code=422, content={"detail": exc.errors()})
+
+    return JSONResponse(status_code=500, content={"detail": str(exc)})
+
+def main() -> None:
+    import uvicorn
+    uvicorn.run(
+        "main:app",
+        host=HOST,
+        port=PORT,
+        reload=False,
+        workers=UVICORN_WORKERS,
+    )
+
+if __name__ == "__main__":
+    main()
